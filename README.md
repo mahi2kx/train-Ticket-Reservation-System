@@ -64,8 +64,8 @@ everything, including a few sample trains.
 ## Default Admin Login
 
 ```
-Username: admin
-Password: admin123
+Username: mahi2kx
+Password: mahi@143
 ```
 (Hardcoded in `Main.java` for simplicity — change `ADMIN_USERNAME` /
 `ADMIN_PASSWORD` there, or replace with a DB-backed admin table if you'd
